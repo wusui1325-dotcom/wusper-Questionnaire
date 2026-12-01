@@ -1,0 +1,12 @@
+name = "wusper-questionnaire"
+main = "src/index.js"
+compatibility_date = "2025-10-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wusper-questionnaire-db"
+database_id = "7487a638-2756-485f-a3d8-667990f708ca"
+
+[[routes]]
+pattern = "ques.wusper.com"
+custom_domain = true
