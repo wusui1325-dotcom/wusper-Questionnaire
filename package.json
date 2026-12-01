@@ -1,0 +1,17 @@
+{
+  "name": "wusper-questionnaire",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Modern monochrome login-free questionnaire & polling web app powered by Cloudflare Workers + D1.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute wusper-questionnaire-db --remote --file=./schema.sql",
+    "db:init:local": "wrangler d1 execute wusper-questionnaire-db --local --file=./schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
